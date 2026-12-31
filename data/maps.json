@@ -292,9 +292,9 @@
     "scenario": "Antistasi_abramia.abramia",
     "download": "https://steamcommunity.com/sharedfiles/filedetails/?id=648775794",
     "downloadLabel": "Download",
-    "resources": 4,
-    "factories": 4,
-    "outposts": 11,
+    "resources": 6,
+    "factories": 5,
+    "outposts": 16,
     "seaports": 4,
     "militaryBases": 2,
     "airports": 5
